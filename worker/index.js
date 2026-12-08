@@ -62,6 +62,20 @@ async function handleReview(request, env) {
   return sendTg(env, text);
 }
 
+const RU_MAIL = /@[^\s@]*\.(ru|su|рф)\b|@(mail|yandex|rambler|bk|list|inbox)\./i;
+
+function isRuPhone(s) {
+  const d = String(s || '').replace(/[^\d+]/g, '');
+  return /^(\+7|7)\d{10}$/.test(d) || /\+7\d{10}/.test(d);
+}
+
+function isRuSpam(lead) {
+  const all = [lead.contact, lead.phone, lead.task].join(' ');
+  if (RU_MAIL.test(all)) return true;
+  if (isRuPhone(lead.phone) || isRuPhone(lead.contact)) return true;
+  return /\+7[\s\-()]*\d{3}[\s\-()]*\d{3}[\s\-]*\d{2}[\s\-]*\d{2}/.test(lead.task);
+}
+
 async function handleLead(request, env) {
   if (!env.TG_BOT_TOKEN || !env.TG_CHAT_ID) return json({ ok: false, error: 'not_configured' }, 500);
 
@@ -85,6 +99,9 @@ async function handleLead(request, env) {
     task: clean(body.task, MAX.task),
   };
   if (!lead.name || !lead.contact || !lead.task) return json({ ok: false, error: 'required' }, 422);
+
+  // Блок заявок з російськими номерами (+7) і поштами .ru/.su/.рф — тихо, без помилки
+  if (isRuSpam(lead)) return json({ ok: true });
 
   const page = clean(body.page, 200);
   const lang = body.lang === 'en' ? 'EN' : 'UA';
