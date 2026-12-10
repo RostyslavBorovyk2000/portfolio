@@ -334,6 +334,8 @@
     "see_case": "See the case",
     "includes": "// What the bot does",
     "includes_title": "What it takes over",
-    "more_kicker": "// In detail"
+    "more_kicker": "// In detail",
+    "tg_btn": "Message on Telegram",
+    "tg_text": "Hi! I'm interested in a bot for my business: {niche}. I'd like a free call."
   }
 }

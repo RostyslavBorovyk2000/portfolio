@@ -25,6 +25,7 @@ const more = await relatedPosts(lang, { niche: slug, related_case: d.related_cas
 const { Content } = await render(entry);
 const hasBody = !!entry.body?.trim();
 const page = new URL(url(lang, `/for/${slug}/`), Astro.site).href;
+const tgHref = `https://t.me/${site.telegram}?text=${encodeURIComponent(n.tg_text.replace('{niche}', d.card_title))}`;
 const ld = [
   { '@context': 'https://schema.org', '@type': 'Service', name: d.title, description: d.description, url: page, provider: { '@type': 'Person', name: site.name }, areaServed: ['UA', 'EU', 'US'] },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
@@ -42,8 +43,9 @@ const ld = [
       <p class="lead">{d.lead}</p>
       <div class="cta-row">
         <Btn href={url(lang, '/contact/')}>{n.cta}</Btn>
-        {related && <Btn href={url(lang, `/cases/${slugOf(related.id)}/`)} kind="g">{n.see_case}</Btn>}
+        <Btn href={tgHref} kind="g" external arrow={false}>{n.tg_btn}</Btn>
       </div>
+      {related && <a href={url(lang, `/cases/${slugOf(related.id)}/`)} style="font-family:var(--f-mono);font-size:.82rem;color:var(--brass-hi);align-self:flex-start">{n.see_case} →</a>}
     </div>
     {d.chat.length > 0 && (
       <div class="chat rv" role="img" aria-label={d.chat_title}>
