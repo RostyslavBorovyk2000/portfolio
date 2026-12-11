@@ -31,7 +31,7 @@ related_case: ai-salon-admin
 price_note: The price depends on integrations and the size of the knowledge base. I calculate running costs before we start.
 faq:
   - { q: Can the bot give a wrong answer?, a: "The bot answers only from your knowledge base and has topic limits. If it doesn't know, it hands the question to a person." }
-  - { q: Can you connect my CRM?, a: "Yes. Make connects most CRMs, Google Sheets, Notion and email." }
+  - { q: Can you connect my CRM?, a: "Yes. n8n or Make connect most CRMs, Google Sheets, Notion and email." }
   - { q: How much does AI cost per month?, a: "For a small business usually a few dollars, because AI is called only when needed. I'll show the estimate before we start." }
   - { q: What if Telegram isn't enough?, a: "The same logic can run on your website, Instagram or WhatsApp." }
 ---

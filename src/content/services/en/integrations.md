@@ -1,9 +1,9 @@
 ---
-title: Integrations and optimisation
-seo_title: Make.com integrations and optimisation — Borovyk Automation
-description: CRM, spreadsheet, Notion and email integrations, plus Make.com scenario optimisation to cut costs.
+title: Integrations, n8n and Make.com
+seo_title: n8n and Make.com integrations, Make to n8n migration — Borovyk Automation
+description: CRM, spreadsheet, Notion and email integrations on n8n or Make.com, scenario optimisation and migration from Make to self-hosted n8n so your automations cost a fraction.
 code: API
-short: CRM, spreadsheets, Notion, email. I move logic into the database to make it cheaper.
-items: [Make scenario audit, Database logic instead of credits, "Report: before / after"]
+short: CRM, spreadsheets, Notion, email. n8n or Make.com. I migrate Make to self-hosted n8n to cut costs.
+items: [Make scenario audit, Migration to self-hosted n8n, "Report: before / after"]
 order: 4
 ---

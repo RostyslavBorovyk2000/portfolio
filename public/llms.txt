@@ -11,7 +11,7 @@
 - [AI-адміністратор і бот для запису клієнтів](https://borovyk-automation.com/services/telegram-bots/): для салонів, барбершопів, клінік, СТО — запис 24/7, нагадування, відповіді на питання звичайною мовою. Від $300 + підтримка від $50/міс.
 - [Моніторинг і парсинг сайтів, оголошень і каналів](https://borovyk-automation.com/services/): AI-відбір і сповіщення в Telegram.
 - [Автоматизація контенту](https://borovyk-automation.com/services/): збір, переписування й автопостинг у Telegram, Facebook, LinkedIn з погодженням в один клік. Від $400 + $75/міс.
-- [CRM з AI та інтеграції](https://borovyk-automation.com/services/): CRM під процеси бізнесу, інтеграції з Google Таблицями, Notion, поштою; оптимізація сценаріїв Make.com.
+- [CRM з AI та інтеграції на n8n і Make.com](https://borovyk-automation.com/services/): CRM під процеси бізнесу, інтеграції з Google Таблицями, Notion, поштою; оптимізація сценаріїв Make.com і перенесення з Make на власний n8n, щоб автоматизації коштували в рази менше.
 
 ## Галузі
 
