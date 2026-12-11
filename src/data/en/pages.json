@@ -50,8 +50,8 @@
     "review_text": "Write a few sentences: how things were before the bot, what changed, and what it was like working together. Your review appears on the site after a quick check."
   },
   "services": {
-    "seo_title": "AI automation services: Telegram bots, Make.com, monitoring — Borovyk Automation",
-    "seo_description": "AI-powered Telegram bot development, monitoring and scraping, content automation, Make.com integrations and optimisation. Transparent running-cost estimates.",
+    "seo_title": "AI automation services: bots, B2B lead generation, broadcast monitoring — Borovyk Automation",
+    "seo_description": "AI booking bots, B2B lead generation for sales teams, AI monitoring of video broadcasts and websites, autoposting, CRM and integrations. n8n, Make.com, OpenAI, Claude. Transparent running costs.",
     "kicker": "// Services",
     "title": "Automation that pays for itself",
     "lead": "I take a process that eats hours of your week and turn it into a system that runs on its own.",
@@ -100,7 +100,7 @@
   },
   "about": {
     "seo_title": "About — Rostyslav Borovyk, AI automation specialist",
-    "seo_description": "Rostyslav Borovyk: AI automation with Make.com, Supabase and OpenAI. AI LAB graduate, author of AutoHunter. Freelance and open to full-time roles.",
+    "seo_description": "Rostyslav Borovyk (sole proprietor, Khmelnytskyi, Ukraine): AI automation on n8n, Make.com, OpenAI and Claude. AI bots, B2B lead generation, broadcast monitoring. Author of AutoHunter.",
     "kicker": "// About",
     "title": "Hi, I'm Rostyslav",
     "lead": "An AI automation specialist from Ukraine. I came to automation from front-end development, so I think like an engineer: a system should run on its own, be easy to understand and cost as little as possible.",
@@ -117,7 +117,7 @@
     "stack_title": "What I work with",
     "stack": [
       {
-        "value": "Make.com",
+        "value": "n8n · Make.com",
         "label": "AUTOMATION"
       },
       {
