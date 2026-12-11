@@ -30,8 +30,8 @@ const log = lang === 'uk'
 const person = {
   '@context': 'https://schema.org', '@type': 'Person', name: site.name, jobTitle: site.role,
   url: new URL(url(lang, '/'), Astro.site).href, image: new URL('/img/photo.jpg', Astro.site).href,
-  sameAs: [`https://t.me/${site.telegram}`, `https://t.me/${site.channel}`, `https://www.facebook.com/${site.facebook}`, `https://www.instagram.com/${site.instagram}/`, 'https://github.com/RostyslavBorovyk2000'], knowsAbout: ['Make.com', 'OpenAI', 'Telegram Bot API', 'Supabase', 'AI automation'],
-  address: { '@type': 'PostalAddress', addressCountry: 'UA' },
+  sameAs: [`https://t.me/${site.telegram}`, `https://t.me/${site.channel}`, `https://www.facebook.com/${site.facebook}`, `https://www.instagram.com/${site.instagram}/`, 'https://github.com/RostyslavBorovyk2000'], knowsAbout: ['n8n', 'Make.com', 'OpenAI', 'Claude', 'Telegram Bot API', 'Supabase', 'AI automation', 'B2B lead generation', 'speech-to-text', 'video monitoring'],
+  address: { '@type': 'PostalAddress', addressLocality: 'Khmelnytskyi', addressCountry: 'UA' }, email: site.email,
 };
 const org = {
   '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'Borovyk Automation',

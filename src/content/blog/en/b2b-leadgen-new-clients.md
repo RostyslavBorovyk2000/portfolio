@@ -54,4 +54,6 @@ A simple comparison. If a manager spends 3 hours a day finding and checking cont
 
 We start with a free check. You tell me who you sell to and who your ideal client is, and I **put together a trial list of 15–20 companies** with contacts and ready first messages. You see the result in your own niche before paying anything.
 
+How it works and what it costs: [B2B client search for sales teams](/en/services/b2b-leadgen/).
+
 Want a list for your business? [Write to me](/en/contact/): briefly describe what you sell and to whom, and the first list will arrive within a few days.

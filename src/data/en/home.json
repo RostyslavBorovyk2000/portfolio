@@ -1,6 +1,6 @@
 {
   "seo_title": "AI bots and automation for small business — Borovyk Automation",
-  "seo_description": "AI bots that answer clients, book appointments, send reminders and keep your sheets up to date. Salons, clinics, car service, Telegram channels. From $300 + support from $50/mo.",
+  "seo_description": "AI automation for business: booking bots, B2B lead generation for sales teams, AI monitoring of broadcasts and websites, autoposting. From $300, registered sole proprietor in Ukraine.",
   "hero": {
     "kicker": "// Rostyslav Borovyk",
     "first": "AI bots",
@@ -131,6 +131,14 @@
       {
         "q": "Do I need technical skills?",
         "a": "No. Services, prices, masters and schedules live in a regular Google Sheet that you edit yourself. I set everything up and train your team."
+      },
+      {
+        "q": "What do you automate besides bots?",
+        "a": "B2B lead generation for sales teams (new companies every day with contacts and a ready first message), AI monitoring of video broadcasts and news with transcription and clip cutting, website and listing monitoring, autoposting to Telegram, Facebook and LinkedIn, CRM and Google Sheets integrations. I build on n8n, Make.com, OpenAI and Claude."
+      },
+      {
+        "q": "How much do your services cost?",
+        "a": "Bots and automations from $300 setup plus support from $50/mo. B2B lead generation from $90/mo plus setup from $300, with a free trial batch. Complex systems such as 24/7 broadcast monitoring from $1,500. I estimate service costs before we start."
       }
     ]
   },
