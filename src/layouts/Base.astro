@@ -45,23 +45,25 @@ const svcHref = (s: any) => s.data.has_page ? url(lang, `/services/${slugOf(s.id
   <meta property="og:image" content={ogImage} />
   <meta property="og:locale" content={OG_LOCALE[lang]} />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#141619" />
+  <meta name="theme-color" content="#06050B" />
   <meta name="facebook-domain-verification" content="c8jw48cq2borgyqsd1wknxdkex7feb" />
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-64.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Onest:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" />
   {jsonld.map((o) => <script type="application/ld+json" set:html={JSON.stringify(o)} />)}
   <!-- Cloudflare Web Analytics (без cookie) -->
   {import.meta.env.PROD && <script is:inline defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2c4bd8b8570440f9aaecf45e202b9cbc"}'></script>}
 </head>
 <body>
+  <div class="bgfx" aria-hidden="true"><i></i><i></i><i></i><b style="left:0%;top:0%;animation-delay:0.0s;animation-duration:3s"></b><b style="left:37%;top:53%;animation-delay:0.5s;animation-duration:4s"></b><b style="left:74%;top:6%;animation-delay:1.0s;animation-duration:5s"></b><b style="left:11%;top:59%;animation-delay:1.5s;animation-duration:6s"></b><b style="left:48%;top:12%;animation-delay:2.0s;animation-duration:3s"></b><b style="left:85%;top:65%;animation-delay:2.5s;animation-duration:4s"></b><b style="left:22%;top:18%;animation-delay:3.0s;animation-duration:5s"></b><b style="left:59%;top:71%;animation-delay:0.0s;animation-duration:6s"></b><b style="left:96%;top:24%;animation-delay:0.5s;animation-duration:3s"></b><b style="left:33%;top:77%;animation-delay:1.0s;animation-duration:4s"></b><b style="left:70%;top:30%;animation-delay:1.5s;animation-duration:5s"></b><b style="left:7%;top:83%;animation-delay:2.0s;animation-duration:6s"></b><b style="left:44%;top:36%;animation-delay:2.5s;animation-duration:3s"></b><b style="left:81%;top:89%;animation-delay:3.0s;animation-duration:4s"></b><b style="left:18%;top:42%;animation-delay:0.0s;animation-duration:5s"></b><b style="left:55%;top:95%;animation-delay:0.5s;animation-duration:6s"></b><b style="left:92%;top:48%;animation-delay:1.0s;animation-duration:3s"></b><b style="left:29%;top:1%;animation-delay:1.5s;animation-duration:4s"></b><b style="left:66%;top:54%;animation-delay:2.0s;animation-duration:5s"></b><b style="left:3%;top:7%;animation-delay:2.5s;animation-duration:6s"></b><b style="left:40%;top:60%;animation-delay:3.0s;animation-duration:3s"></b><b style="left:77%;top:13%;animation-delay:0.0s;animation-duration:4s"></b><b style="left:14%;top:66%;animation-delay:0.5s;animation-duration:5s"></b><b style="left:51%;top:19%;animation-delay:1.0s;animation-duration:6s"></b><b style="left:88%;top:72%;animation-delay:1.5s;animation-duration:3s"></b><b style="left:25%;top:25%;animation-delay:2.0s;animation-duration:4s"></b><b style="left:62%;top:78%;animation-delay:2.5s;animation-duration:5s"></b><b style="left:99%;top:31%;animation-delay:3.0s;animation-duration:6s"></b><b style="left:36%;top:84%;animation-delay:0.0s;animation-duration:3s"></b><b style="left:73%;top:37%;animation-delay:0.5s;animation-duration:4s"></b><b style="left:10%;top:90%;animation-delay:1.0s;animation-duration:5s"></b><b style="left:47%;top:43%;animation-delay:1.5s;animation-duration:6s"></b><b style="left:84%;top:96%;animation-delay:2.0s;animation-duration:3s"></b><b style="left:21%;top:49%;animation-delay:2.5s;animation-duration:4s"></b><b style="left:58%;top:2%;animation-delay:3.0s;animation-duration:5s"></b><b style="left:95%;top:55%;animation-delay:0.0s;animation-duration:6s"></b></div>
   <a class="skip" href="#main">{site.skip}</a>
   <div class="progress" aria-hidden="true"></div>
   <header class="hdr">
     <div class="wrap">
-      <a class="logo" href={url(lang, '/')} aria-label={`${site.brand} — ${site.home}`}><i>B</i>{site.brand}</a>
+      <a class="logo" href={url(lang, '/')} aria-label={`${site.brand} — ${site.home}`}><img src="/img/mark-sm.png" alt="" width="180" height="153" /><span class="lt"><b>BOROVYK</b><small>AUTOMATION</small></span></a>
       <nav class="nav" aria-label={site.menu}>
         {site.nav.map((n: any) => <a href={url(lang, n.path)} aria-current={current(n.path) ? 'page' : undefined}>{n.label}</a>)}
         <span class="lang">
@@ -90,7 +92,7 @@ const svcHref = (s: any) => s.data.has_page ? url(lang, `/services/${slugOf(s.id
     <div class="wrap">
       <div class="ftr-g">
         <div>
-          <a class="logo" href={url(lang, '/')}><i>B</i>{site.brand}</a>
+          <a class="logo" href={url(lang, '/')}><img src="/img/mark-sm.png" alt="" width="180" height="153" /><span class="lt"><b>BOROVYK</b><small>AUTOMATION</small></span></a>
           <p class="muted" style="max-width:30ch">{site.footer_text}</p>
         </div>
         <div><h4>{site.footer_site}</h4>{site.nav.filter((n: any) => n.path !== '/services/').map((n: any) => <a href={url(lang, n.path)}>{n.label}</a>)}</div>

@@ -292,3 +292,24 @@
     }
   }
 })();
+
+/* Aurora: живий потік лідів + прожектор у героі */
+(function () {
+  var d = document, reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var f = d.querySelector('[data-feed]');
+  if (f && !reduce) {
+    var items = JSON.parse(f.getAttribute('data-feed')), i = 0;
+    setInterval(function () {
+      i = (i + 1) % items.length;
+      var s = d.createElement('span'); s.setAttribute('data-feed', f.getAttribute('data-feed'));
+      s.textContent = items[i][0] + ' · '; var b = d.createElement('b'); b.textContent = items[i][1]; s.appendChild(b);
+      f.replaceWith(s); f = s;
+    }, 2600);
+  }
+  var hero = d.querySelector('.hero');
+  if (hero && !reduce) hero.addEventListener('pointermove', function (e) {
+    var r = hero.getBoundingClientRect();
+    hero.style.setProperty('--hx', ((e.clientX - r.left) / r.width * 100) + '%');
+    hero.style.setProperty('--hy', ((e.clientY - r.top) / r.height * 100) + '%');
+  });
+})();
