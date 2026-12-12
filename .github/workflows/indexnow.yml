@@ -1,0 +1,29 @@
+name: IndexNow — повідомити Bing про зміни
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Чекаємо, поки Cloudflare задеплоїть сайт
+        run: sleep 150
+      - name: Надсилаємо всі URL із sitemap в IndexNow
+        env:
+          HOST: borovyk-automation.com
+          KEY: 9cec9ae2243f4046619345f4f600ab6f
+        run: |
+          set -e
+          urls=$(for sm in $(curl -fsS https://$HOST/sitemap-index.xml | grep -o '<loc>[^<]*</loc>' | sed 's#</\?loc>##g'); do
+                   curl -fsS "$sm" | grep -o '<loc>[^<]*</loc>' | sed 's#</\?loc>##g'
+                 done | sort -u)
+          echo "URL: $(echo "$urls" | wc -l)"
+          list=$(echo "$urls" | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          body=$(printf '{"host":"%s","key":"%s","keyLocation":"https://%s/%s.txt","urlList":%s}' "$HOST" "$KEY" "$HOST" "$KEY" "$list")
+          code=$(curl -s -o /tmp/r.txt -w '%{http_code}' -X POST https://api.indexnow.org/indexnow \
+                 -H 'Content-Type: application/json; charset=utf-8' -d "$body")
+          echo "IndexNow відповів: $code"; cat /tmp/r.txt || true
+          [ "$code" = "200" ] || [ "$code" = "202" ]
