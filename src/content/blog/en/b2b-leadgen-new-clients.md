@@ -1,6 +1,6 @@
 ---
 title: "B2B lead generation: get new clients every day instead of searching for weeks"
-description: "B2B lead generation without cold lists or manual research: a daily list of companies with contacts, a reason to reach out and a ready first message. Free trial list of 15–20 companies."
+description: "B2B lead generation without cold lists or manual research: a daily list of companies with contacts, a reason to reach out and a ready first message. 2-week pilot for $150."
 date: 2026-12-03
 category: FOR BUSINESS
 read_minutes: 4
@@ -52,7 +52,7 @@ A simple comparison. If a manager spends 3 hours a day finding and checking cont
 
 ## How to start
 
-We start with a free check. You tell me who you sell to and who your ideal client is, and I **put together a trial list of 15–20 companies** with contacts and ready first messages. You see the result in your own niche before paying anything.
+We start with a 2-week pilot for $150. You tell me who you sell to and who your ideal client is, I set up the system and **within 2 weeks you get 30–40 verified companies** with contacts and ready first messages. If you continue, the $150 is credited toward setup.
 
 How it works and what it costs: [B2B client search for sales teams](/en/services/b2b-leadgen/).
 
