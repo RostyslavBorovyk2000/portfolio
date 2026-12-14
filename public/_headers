@@ -12,6 +12,3 @@
 
 /files/*
   Cache-Control: public, max-age=300
-
-/files/fh/*
-  Access-Control-Allow-Origin: *
