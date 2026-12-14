@@ -27,7 +27,7 @@ const hasBody = !!entry.body?.trim();
 const page = new URL(url(lang, `/for/${slug}/`), Astro.site).href;
 const tgHref = `https://t.me/${site.telegram}?text=${encodeURIComponent(n.tg_text.replace('{niche}', d.card_title))}`;
 const ld = [
-  { '@context': 'https://schema.org', '@type': 'Service', name: d.title, description: d.description, url: page, provider: { '@type': 'Person', name: site.name }, areaServed: ['UA', 'EU', 'US'] },
+  { '@context': 'https://schema.org', '@type': 'Service', name: d.title, description: d.description, url: page, provider: { '@type': 'ProfessionalService', name: 'Borovyk Automation', url: new URL(url(lang, '/'), Astro.site).href, telephone: '+380939979407', email: site.email, address: { '@type': 'PostalAddress', addressLocality: 'Khmelnytskyi', addressRegion: 'Khmelnytskyi Oblast', addressCountry: 'UA' } }, areaServed: d.area ? [{ '@type': 'City', name: d.area }, { '@type': 'AdministrativeArea', name: lang === 'uk' ? 'Хмельницька область' : 'Khmelnytskyi Oblast' }, 'UA'] : ['UA', 'EU', 'US'] },
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
     { '@type': 'ListItem', position: 1, name: site.home, item: new URL(url(lang, '/'), Astro.site).href },
     { '@type': 'ListItem', position: 2, name: d.card_title, item: page } ] },

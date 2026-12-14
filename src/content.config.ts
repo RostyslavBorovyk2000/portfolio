@@ -104,6 +104,7 @@ const niches = defineCollection({
     card_title: z.string(),
     card_text: z.string(),
     order: z.number().default(10),
+    area: z.string().optional(),
     lead: z.string(),
     problem_title: z.string(),
     problem: z.string(),

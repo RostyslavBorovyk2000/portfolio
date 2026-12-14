@@ -35,7 +35,7 @@ const person = {
 };
 const org = {
   '@context': 'https://schema.org', '@type': 'ProfessionalService', name: 'Borovyk Automation',
-  url: new URL(url(lang, '/'), Astro.site).href, areaServed: ['UA', 'EU', 'US'], founder: { '@type': 'Person', name: site.name },
+  url: new URL(url(lang, '/'), Astro.site).href, areaServed: [{ '@type': 'City', name: 'Khmelnytskyi' }, 'UA', 'EU', 'US'], telephone: '+380939979407', email: site.email, address: { '@type': 'PostalAddress', addressLocality: 'Khmelnytskyi', addressRegion: 'Khmelnytskyi Oblast', addressCountry: 'UA' }, sameAs: [`https://t.me/${site.telegram}`, 'https://github.com/RostyslavBorovyk2000'], founder: { '@type': 'Person', name: site.name },
   serviceType: svc.map((s) => s.data.title),
 };
 const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: h.faq.items.map((i: any) => ({ '@type': 'Question', name: i.q, acceptedAnswer: { '@type': 'Answer', text: i.a } })) };

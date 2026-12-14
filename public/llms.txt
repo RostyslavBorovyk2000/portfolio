@@ -15,6 +15,7 @@
 
 ## Галузі
 
+- [Автоматизація бізнесу в Хмельницькому](https://borovyk-automation.com/for/khmelnytskyi/): автоматизатор із Хмельницького, зустріч у місті або онлайн
 - [Салони краси й барбершопи](https://borovyk-automation.com/for/salons/)
 - [Клініки](https://borovyk-automation.com/for/clinics/)
 - [СТО й автосервіси](https://borovyk-automation.com/for/car-service/)
