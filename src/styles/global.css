@@ -709,3 +709,16 @@ input[type=range]{background:linear-gradient(90deg,#8B5CF6 var(--p,30%),var(--li
 .feed span b{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media (max-width:640px){.feed{border-radius:1rem;font-size:.85rem}}
 @media (prefers-reduced-motion:reduce){.bgfx i,.bgfx b,.hero .mark,.grad,.h2 em{animation:none!important}}
+
+/* ---- кнопки: світіння за курсором + градієнтна рамка, що оживає (замість «магніту», 14.12) ---- */
+@property --ba{syntax:"<angle>";initial-value:0deg;inherits:false}
+html[data-btn="magnetic"] .btn{transform:none;transition:transform .35s var(--ease),box-shadow .35s,background .3s,color .3s,border-color .3s}
+html[data-btn="magnetic"] .btn::after{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;pointer-events:none;background:radial-gradient(7rem circle at var(--bx,50%) var(--by,50%),rgba(255,255,255,.38),transparent 65%);opacity:0;transition:opacity .35s}
+html[data-btn="magnetic"] .btn:hover::after{opacity:1}
+html[data-btn="magnetic"] .btn:hover{transform:translateY(-2px)}
+html[data-btn="magnetic"] .btn:active{transform:translateY(0) scale(.97)}
+html[data-btn="magnetic"] .btn-p:hover{box-shadow:0 0 0 1px rgba(196,181,253,.5),0 1rem 2.8rem -.5rem rgba(139,92,246,.85),0 0 2.2rem -.4rem rgba(96,165,250,.7)}
+html[data-btn="magnetic"] .btn-g:hover{border-color:transparent;color:#fff;background:linear-gradient(var(--bg),var(--bg)) padding-box,conic-gradient(from var(--ba),#8B5CF6,#60A5FA,#C4B5FD,#8B5CF6) border-box;animation:bspin 2.4s linear infinite;box-shadow:0 .8rem 2.2rem -.8rem rgba(139,92,246,.7)}
+html[data-btn="magnetic"] .btn-g:hover::after{background:radial-gradient(7rem circle at var(--bx,50%) var(--by,50%),rgba(139,92,246,.35),transparent 65%)}
+@keyframes bspin{to{--ba:360deg}}
+@media (prefers-reduced-motion:reduce){html[data-btn="magnetic"] .btn-g:hover{animation:none}html[data-btn="magnetic"] .btn:hover{transform:none}}

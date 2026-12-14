@@ -60,7 +60,7 @@
     c.style.setProperty('--mx', (e.clientX - r.left) + 'px'); c.style.setProperty('--my', (e.clientY - r.top) + 'px');
   });
 
-  /* ---- кнопки «Магніт»: хвиля при натисканні, тяжіння до курсора, різні затримки «живої» анімації ---- */
+  /* ---- кнопки: хвиля при натисканні, світіння за курсором, різні затримки «живої» анімації ---- */
   d.querySelectorAll('.btn').forEach(function (b, i) { b.style.setProperty('--idle', (i * 0.7 % 4).toFixed(1) + 's'); });
   d.addEventListener('pointerdown', function (e) {
     var b = e.target.closest && e.target.closest('.btn'); if (!b) return;
@@ -71,12 +71,11 @@
   });
   if (!reduce && matchMedia('(hover:hover)').matches) {
     var btns = d.querySelectorAll('.btn');
+    /* світіння всередині кнопки йде за курсором (кнопка сама не рухається) */
     d.addEventListener('pointermove', function (e) {
-      btns.forEach(function (b) {
-        var r = b.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
-        var dx = e.clientX - cx, dy = e.clientY - cy;
-        b.style.transform = Math.hypot(dx, dy) < 110 ? 'translate(' + dx * 0.22 + 'px,' + dy * 0.3 + 'px)' : '';
-      });
+      var b = e.target.closest && e.target.closest('.btn'); if (!b) return;
+      var r = b.getBoundingClientRect();
+      b.style.setProperty('--bx', (e.clientX - r.left) + 'px'); b.style.setProperty('--by', (e.clientY - r.top) + 'px');
     });
   }
 
