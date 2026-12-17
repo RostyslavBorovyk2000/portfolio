@@ -1,16 +1,16 @@
 {
-  "seo_title": "AI automation for business: bots, B2B lead generation, monitoring — Borovyk Automation",
-  "seo_description": "AI automation for business: booking bots, B2B lead generation for sales teams, AI monitoring of broadcasts and websites, autoposting. From $300, registered sole proprietor in Ukraine.",
+  "seo_title": "AI business automation: bots, leads, reports, finding clients — Borovyk Automation",
+  "seo_description": "I automate any business process: incoming requests, bookings, reminders, documents, reports, finding new clients, AI replies. From $300, registered sole proprietor in Ukraine.",
   "hero": {
     "kicker": "// Rostyslav Borovyk",
-    "first": "AI bots",
-    "last": "for small business",
-    "lead": "They answer clients, **book and remind**, and keep your sheets up to date while you work. Built around your processes, from a beauty salon to a car service.",
+    "first": "AI automation",
+    "last": "for your business",
+    "lead": "Incoming requests, bookings, reminders, documents, reports, finding new clients. **Any process that repeats every day** can go to a bot or AI. Built around your business, whatever it is.",
     "btn_main": "Discuss a project",
-    "btn_second": "How it works",
+    "btn_second": "See case studies",
     "trust": [
       "Reply within a day",
-      "Free review of your booking flow",
+      "Free review of your processes",
       "Running-cost estimate before start"
     ],
     "chip_cost": "START: **from $300**, support from $50/mo",
@@ -31,25 +31,25 @@
   "numbers": [
     {
       "value": "24/7",
-      "label": "client booking without a receptionist"
-    },
-    {
-      "value": "8–10 h",
-      "label": "a month freed from messaging (estimate at 30–40 bookings)"
-    },
-    {
-      "value": "2",
-      "label": "reminders before a visit: a day and an hour before"
+      "label": "requests and client replies, no days off"
     },
     {
       "value": "11",
       "label": "AI automations in the portfolio"
+    },
+    {
+      "value": "from $300",
+      "label": "to start, support from $50/mo"
+    },
+    {
+      "value": "1–3 weeks",
+      "label": "to full launch, first version in a few days"
     }
   ],
   "live": {
     "kicker": "// What it looks like inside",
-    "title": "What happens at 10 pm when the salon is closed",
-    "text": "A client writes in the evening. The bot understands dates in plain words, sees the masters' schedules and offers only truly free slots. The booking lands in the sheet and the master's calendar, and the client gets reminders a day and an hour before the visit.",
+    "title": "Example: what happens at 10 pm when you're already home",
+    "text": "A client writes in the evening. The bot understands dates in plain words, sees the schedule and offers only truly free slots. The booking lands in the sheet and the calendar, and the client gets reminders a day and an hour before the visit. Requests, orders and quote enquiries work the same way in any field.",
     "btn": "Case breakdown",
     "label": "DEMO LOG · AI RECEPTIONIST"
   },
@@ -60,10 +60,10 @@
   },
   "services": {
     "kicker": "// Services",
-    "title": "What the bot takes over",
+    "title": "What can be automated",
     "all": "All services →",
     "other_title": "Something else?",
-    "other_text": "Don't see your routine on the list? Describe it in a few sentences and I'll tell you what a bot can take over and what it would cost."
+    "other_text": "Don't see your task on the list? Describe it in a few sentences and I'll tell you how to automate it and what it would cost."
   },
   "roi": {
     "kicker": "// Calculator",
@@ -105,8 +105,8 @@
   },
   "about": {
     "kicker": "// About",
-    "title": "I build bots that free you from messaging",
-    "text": "I came to AI from front-end development and completed the AI Specialist course at AI LAB. I build AI receptionists for appointment-based businesses, B2B lead generation systems for sales teams and AI monitoring of broadcasts and websites on n8n, Make.com, OpenAI and Claude. I count every cent of running cost: services should cost less than the work of the person they replace.",
+    "title": "I automate routine so you can run your business",
+    "text": "I came to AI from front-end development, completed the AI Specialist course at AI LAB, and before that spent 7 years in B2B sales. I automate processes for a specific business: bots for requests and bookings, reports, documents, sheet and CRM integrations, finding new clients for sales teams, AI monitoring of broadcasts and websites. I build on n8n, Make.com, OpenAI and Claude. I count every cent of running cost: services should cost less than the work of the person they replace.",
     "btn": "More about me"
   },
   "faq": {
@@ -114,8 +114,12 @@
     "title": "Frequently asked questions",
     "items": [
       {
-        "q": "We already have online booking (Booksy, Altegio). Why a bot?",
-        "a": "Online booking is a form the client has to find and fill in. The bot answers where the client already writes, in plain language: prices, masters, free time. If your system has an API the bot books straight into it; if not, it sends the client your booking link. Plus reminders and bringing clients back."
+        "q": "Which processes can be automated?",
+        "a": "Almost anything that repeats: capturing requests from every messenger and the website, bookings and reminders, answers to common questions, invoices and payment reminders, documents from templates, owner reports, filling sheets and CRMs, finding new clients. On a free review we'll find together what takes up most of your time."
+      },
+      {
+        "q": "My field isn't among the examples. Do you work with it?",
+        "a": "Most likely yes. Processes in different businesses are very similar: requests, clients, payments, documents. I've worked with salons, car services, an air-conditioning company, Telegram channels and B2B distributors. Describe your task and I'll tell you honestly whether it can be automated."
       },
       {
         "q": "Won't a bot put clients off?",
@@ -123,7 +127,7 @@
       },
       {
         "q": "How long does launch take?",
-        "a": "A first working version takes a few days. A full launch with your services, masters and reminders takes 1–3 weeks, depending on the number of masters and services."
+        "a": "A first working version takes a few days. A full launch covering all your scenarios takes 1–3 weeks, depending on complexity."
       },
       {
         "q": "What does it cost to run?",
@@ -131,7 +135,7 @@
       },
       {
         "q": "Do I need technical skills?",
-        "a": "No. Services, prices, masters and schedules live in a regular Google Sheet that you edit yourself. I set everything up and train your team."
+        "a": "No. Data (services, prices, schedules, clients) usually lives in a regular Google Sheet that you edit yourself. I set everything up and train your team."
       },
       {
         "q": "What do you automate besides bots?",
@@ -145,7 +149,7 @@
   },
   "for": {
     "kicker": "// Who it's for",
-    "title": "Solutions for your business",
-    "other": "Your business isn't listed? Describe your routine and I'll tell you what a bot can take over."
+    "title": "I work with any business",
+    "other": "Your field isn't listed? No problem: describe your routine and I'll tell you what can be automated."
   }
 }

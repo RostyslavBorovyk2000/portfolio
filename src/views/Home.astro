@@ -51,10 +51,10 @@ const faqLd = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity
         <p class="lead" set:html={inline(h.hero.lead)} />
         <div class="cta-row">
           <Btn href={url(lang, '/contact/')}>{h.hero.btn_main}</Btn>
-          <Btn href={url(lang, '/cases/ai-salon-admin/')} kind="g">{h.hero.btn_second}</Btn>
+          <Btn href={url(lang, '/cases/')} kind="g">{h.hero.btn_second}</Btn>
         </div>
         <div class="trust">{h.hero.trust.map((t: string) => <span>{t}</span>)}</div>
-        <p class="feed" aria-live="off"><i class="dot"></i><small>LIVE</small><span data-feed={JSON.stringify(lang === 'uk' ? [['Новий лід: виробник меблів, Хмельницький','9/10'],['Тендер Prozorro: обладнання для клініки','8/10'],['Відкриття: новий склад у Львові','9/10'],['Вакансія B2B-менеджера: дистриб\'ютор','7/10'],['Розширення: завод у Черкасах','8/10']] : [['New lead: furniture maker, Khmelnytskyi','9/10'],['Prozorro tender: clinic equipment','8/10'],['Opening: new warehouse in Lviv','9/10'],['Hiring a B2B manager: distributor','7/10'],['Expansion: plant in Cherkasy','8/10']])}>{lang === 'uk' ? 'Новий лід: виробник меблів, Хмельницький' : 'New lead: furniture maker, Khmelnytskyi'} · <b>9/10</b></span></p>
+        <p class="feed" aria-live="off"><i class="dot"></i><small>LIVE</small><span data-feed={JSON.stringify(lang === 'uk' ? [['Заявка з Instagram → таблиця і менеджер','0,8 с'],['Запис на суботу 14:30 підтверджено','23:04'],['Рахунок №124 оплачено → акт надіслано','auto'],['Новий B2B-лід: виробник меблів','9/10'],['Ранковий звіт власнику відправлено','08:00']] : [['Instagram request → sheet and manager','0.8 s'],['Saturday 2:30 pm booking confirmed','11:04 pm'],['Invoice #124 paid → act sent','auto'],['New B2B lead: furniture maker','9/10'],['Morning report sent to owner','8:00 am']])}>{lang === 'uk' ? 'Заявка з Instagram → таблиця і менеджер' : 'Instagram request → sheet and manager'} · <b>{lang === 'uk' ? '0,8 с' : '0.8 s'}</b></span></p>
       </div>
     </div>
   </section>
